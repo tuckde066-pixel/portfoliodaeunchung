@@ -66,4 +66,62 @@ const WORKS = [
     ],
     text: ""
   },
+   {
+    slug: "nothing",
+    category: "Painting",
+    year: 2025,
+    title: "〈아무것도 이뤄내지 못했을 때〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "126 × 116 cm",
+    images: [
+      { src: "works/nothing.png", caption: "" }
+    ],
+    text: ""
+  },
+    {
+    slug: "sibling",
+    category: "Painting",
+    year: 2024,
+    title: "〈형제〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "91.5 × 122.5 cm(double-sided)",
+    images: [
+      { src: "works/sibling-01.jpg", caption: "" },
+      { src: "works/sibling-02.jpg", caption: "" }
+    ],
+    text: ""
+  },
+      {
+    slug: "princess",
+    category: "Painting",
+    year: 2024,
+    title: "〈프린세스 메이커〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "122.5 × 91.5 cm(double-sided)",
+    images: [
+      { src: "works/princess-01.jpg", caption: "" },
+      { src: "works/princess-02.jpg", caption: "" }
+    ],
+    text: ""
+  },
+        {
+    slug: "clean girl",
+    category: "Painting",
+    year: 2024,
+    title: "〈깨끗한 여성〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "122.5 × 91.5 cm",
+    images: [
+      { src: "works/clean girl.jpg", caption: "" }
+    ],
+    text: ""
+  },
 ];
