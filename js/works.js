@@ -37,3 +37,18 @@ const WORKS = [
     text: ""
   },
 ];
+    {
+    slug: "poking",
+    category: "Painting",
+    year: 2025,
+    title: "〈찌르거나 가만히 있거나〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "199 × 122.5 cm",
+    images: [
+      { src: "works/poking-01.jpg", caption: "" }
+      { src: "works/poking-02.jpg", caption: "" }
+    ],
+    text: ""
+  },
