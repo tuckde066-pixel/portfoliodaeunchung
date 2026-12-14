@@ -36,7 +36,6 @@ const WORKS = [
     ],
     text: ""
   },
-];
     {
     slug: "poking",
     category: "Painting",
@@ -47,8 +46,8 @@ const WORKS = [
     mediumEn: "Acrylic on jute",
     size: "199 × 122.5 cm",
     images: [
-      { src: "works/poking-01.jpg", caption: "" }
-      { src: "works/poking-02.jpg", caption: "" }
+      { src: "works/poking-01.png", caption: "" },
+      { src: "works/poking-02.png", caption: "" }
     ],
     text: ""
   },
