@@ -51,3 +51,19 @@ const WORKS = [
     ],
     text: ""
   },
+ {
+    slug: "smile",
+    category: "Painting",
+    year: 2025,
+    title: "〈smile〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "122.5 × 91.5 cm",
+    images: [
+      { src: "works/smile-01.png", caption: "" },
+      { src: "works/smile-02.png", caption: "" }
+    ],
+    text: ""
+  },
+];
