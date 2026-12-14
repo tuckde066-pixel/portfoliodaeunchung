@@ -247,3 +247,16 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
    .year-block, .site-footer, .pager, .detail-head { max-width: var(--col); }
    .text-list, .cv section, .ex-row, .body-text { max-width: min(var(--col), 760px); }
    .work-item, .figure { margin-left: auto; margin-right: auto; }
+
+/* ───────── 작품 이미지 크기 ───────── */
+.work-item img,
+.figure img {
+  max-width: min(100%, 720px);   /* 가로 작품 최대 너비 ← 이 숫자로 조절 */
+  max-height: 78vh;              /* 세로 작품 최대 높이 (화면 높이의 78%) */
+  width: auto;
+  height: auto;
+}
+@media (max-width: 760px) {
+  .work-item img,
+  .figure img { max-width: 90%; max-height: 65vh; }   /* 휴대폰 */
+}
