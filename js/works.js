@@ -44,7 +44,7 @@ const WORKS = [
     titleEn: "",
     medium: "황마에 아크릴릭",
     mediumEn: "Acrylic on jute",
-    size: "199 × 122.5 cm",
+    size: "199 × 122.5 cm(double-sided)",
     images: [
       { src: "works/poking-01.png", caption: "" },
       { src: "works/poking-02.png", caption: "" }
@@ -59,7 +59,7 @@ const WORKS = [
     titleEn: "",
     medium: "황마에 아크릴릭",
     mediumEn: "Acrylic on jute",
-    size: "122.5 × 91.5 cm",
+    size: "122.5 × 91.5 cm(double-sided)",
     images: [
       { src: "works/smile-01.png", caption: "" },
       { src: "works/smile-02.png", caption: "" }
