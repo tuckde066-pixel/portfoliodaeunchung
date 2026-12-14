@@ -111,7 +111,7 @@ const WORKS = [
     text: ""
   },
         {
-    slug: "clean girl",
+    slug: "cleangirl",
     category: "Painting",
     year: 2024,
     title: "〈깨끗한 여성〉",
@@ -125,7 +125,7 @@ const WORKS = [
     text: ""
   },
           {
-    slug: "like fairy",
+    slug: "likefairy",
     category: "Painting",
     year: 2024,
     title: "〈선녀처럼〉",
