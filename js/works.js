@@ -120,7 +120,7 @@ const WORKS = [
     mediumEn: "Acrylic on jute",
     size: "122.5 × 91.5 cm",
     images: [
-      { src: "works/clean girl.jpg", caption: "" }
+      { src: "works/cleangirl.jpg", caption: "" }
     ],
     text: ""
   },
@@ -134,7 +134,7 @@ const WORKS = [
     mediumEn: "Acrylic on jute",
     size: "33 × 24.2 cm",
     images: [
-      { src: "works/like fairy.jpg", caption: "" }
+      { src: "works/likefairy.jpg", caption: "" }
     ],
     text: ""
   },
