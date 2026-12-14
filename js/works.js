@@ -124,4 +124,32 @@ const WORKS = [
     ],
     text: ""
   },
+          {
+    slug: "like fairy",
+    category: "Painting",
+    year: 2024,
+    title: "〈선녀처럼〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "33 × 24.2 cm",
+    images: [
+      { src: "works/like fairy.jpg", caption: "" }
+    ],
+    text: ""
+  },
+            {
+    slug: "shrimp",
+    category: "Painting",
+    year: 2024,
+    title: "〈아쉬운 산책〉",
+    titleEn: "",
+    medium: "황마에 아크릴릭",
+    mediumEn: "Acrylic on jute",
+    size: "37 × 62 cm",
+    images: [
+      { src: "works/shrimp.jpg", caption: "" }
+    ],
+    text: ""
+  },
 ];
