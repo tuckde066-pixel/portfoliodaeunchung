@@ -262,8 +262,8 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
 }
 /* ───────── CV 소개 글: 양쪽 정렬 ───────── */
 .cv section p {
-  text-align: justify;        /* 양쪽 정렬 */
-  line-height: 1.85;          /* 줄 간격 (모든 줄에 똑같이 적용) */
-  margin-bottom: 1.2em;       /* 문단 사이 간격 */
-  hyphens: auto;              /* 영문: 긴 단어를 하이픈으로 나눠 간격을 고르게 */
+  text-align: justify;
+  line-height: 1.85;      /* 줄 간격 (모든 줄에 똑같이 적용) */
+  margin: 0;              /* 문단 사이 추가 여백 없음 */
+  .cv section p + p { text-indent: 1em; }
 }
