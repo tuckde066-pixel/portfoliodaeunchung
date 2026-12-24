@@ -118,7 +118,7 @@ function renderWorksIndex(root) {
                const shown = w.double ? w.images.slice(0, 2) : [w.images[0]];
         return `
         <figure class="work-item${w.double ? " is-double" : ""}">
-          <div class="work-imgs">${shown.map((im, k) => `<img src="${esc(im.src)}" alt="${esc(w.title)}" loading="lazy" data-slide="${first + k}">`).join("")}</div>
+        <div class="work-imgs">${shown.map((im, k) => `<img src="${esc(im.src)}" alt="${esc(w.title)}" loading="lazy" data-slide="${first + k}"${im.width ? ` style="max-width:calc(${im.width}% - 12px)"` : ""}>`).join("")}</div>
           <figcaption class="caption">${esc(workLine(w))}</figcaption>
         </figure>`;
       }).join("") || "<p class=\"meta\">이 연도의 작품이 없습니다.</p>"}
