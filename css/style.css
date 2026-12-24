@@ -280,7 +280,7 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
 /* ───────── 양면 작품: 앞·뒷면 나란히 ───────── */
 .work-item.is-double { width: auto; }
 .work-item.is-double .work-imgs {
-  display: flex; justify-content: center; align-items: flex-end;
+  display: flex; justify-content: center; align-items: center;
   gap: 24px;                         /* 두 이미지 사이 간격 */
 }
 .work-item.is-double img {
