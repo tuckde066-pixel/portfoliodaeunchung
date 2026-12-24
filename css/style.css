@@ -275,3 +275,5 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
 @media (max-width: 760px) {
   .ex-row { margin-left: 0; }
 }
+/* ───────── Texts 목록: 위쪽 줄 없애기 ───────── */
+.text-list { border-top: none; }
