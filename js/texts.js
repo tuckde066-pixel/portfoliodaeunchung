@@ -12,26 +12,4 @@
 */
 
 const TEXTS = [
-  {
-    slug: "artist-statement",
-    year: 2026,
-    title: "Statement",
-    titleEn: "Artist Statement",
-    author: "",
-    source: "",
-    body: `작가노트 첫 문단을 여기에 씁니다.
-
-두 번째 문단입니다. 엔터를 두 번 치면 문단이 나뉩니다.`,
-    pdf: ""
-  },
-  {
-    slug: "sample-review",
-    year: 2025,
-    title: "평론 제목",
-    titleEn: "",
-    author: "필자 이름",
-    source: "『전시 도록』",
-    body: `평론 본문을 여기에 씁니다.`,
-    pdf: ""
-  }
 ];
