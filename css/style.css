@@ -291,5 +291,5 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
 }
 @media (max-width: 760px) {
   .work-item.is-double .work-imgs { gap: 10px; }
-  .work-item.is-double img { max-width: calc(50% - 5px); max-height: 45vh; }
+  .work-item.is-double img { max-width: calc(50% - 10px); max-height: 45vh; }
 }
