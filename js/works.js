@@ -38,6 +38,7 @@ const WORKS = [
   },
     {
     slug: "poking",
+    double: true,
     category: "Painting",
     year: 2025,
     title: "〈찌르거나 가만히 있거나〉",
@@ -53,6 +54,7 @@ const WORKS = [
   },
  {
     slug: "smile",
+    double: true,
     category: "Painting",
     year: 2025,
     title: "〈smile〉",
@@ -82,6 +84,7 @@ const WORKS = [
   },
     {
     slug: "sibling",
+    double: true,
     category: "Painting",
     year: 2024,
     title: "〈형제〉",
@@ -97,6 +100,7 @@ const WORKS = [
   },
       {
     slug: "princess",
+    double: true,
     category: "Painting",
     year: 2024,
     title: "〈프린세스 메이커〉",
