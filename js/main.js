@@ -115,9 +115,10 @@ function renderWorksIndex(root) {
           caption: workLine(w) + (im.caption ? ` (${im.caption})` : "")
         }));
         if (!w.images || !w.images.length) return "";
+               const shown = w.double ? w.images.slice(0, 2) : [w.images[0]];
         return `
-        <figure class="work-item">
-          <img src="${esc(w.images[0].src)}" alt="${esc(w.title)}" loading="lazy" data-slide="${first}">
+        <figure class="work-item${w.double ? " is-double" : ""}">
+          <div class="work-imgs">${shown.map((im, k) => `<img src="${esc(im.src)}" alt="${esc(w.title)}" loading="lazy" data-slide="${first + k}">`).join("")}</div>
           <figcaption class="caption">${esc(workLine(w))}</figcaption>
         </figure>`;
       }).join("") || "<p class=\"meta\">이 연도의 작품이 없습니다.</p>"}
