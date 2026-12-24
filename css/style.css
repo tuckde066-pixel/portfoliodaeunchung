@@ -267,3 +267,11 @@ a.ex-row:hover .title { text-decoration: underline; text-underline-offset: 4px; 
   margin: 0;              /* 문단 사이 추가 여백 없음 */
   .cv section p + p { text-indent: 1em; }
 }
+/* ───────── 전시 목록: 연도 왼쪽 끝에 맞추기 ───────── */
+.ex-row {
+  margin-left: 20px;      /* 연도 라인보다 들어가는 정도 */
+  margin-right: auto;
+}
+@media (max-width: 760px) {
+  .ex-row { margin-left: 0; }
+}
