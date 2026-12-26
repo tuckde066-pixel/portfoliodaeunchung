@@ -226,4 +226,116 @@ const WORKS = [
     ],
     text: ""
   },
+            {
+    slug: "raining",
+    category: "Painting",
+    year: 2023,
+    title: "〈맴도는 충돌〉",
+    titleEn: "",
+    medium: "종이에 수채 물감, 연필",
+    mediumEn: "Watercolor, Pencil on paper(Jangji)",
+    size: "60.6 × 90.9 cm",
+    images: [
+      { src: "works/raining.jpg", caption: "" }
+    ],
+    text: ""
+  },
+              {
+    slug: "palace",
+    category: "Painting",
+    year: 2023,
+    title: "〈확신의 광장〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감",
+    mediumEn: "Watercolor on canvas",
+    size: "72.7 × 90.9 cm",
+    images: [
+      { src: "works/palace.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                {
+    slug: "papershadow",
+    category: "Painting",
+    year: 2023,
+    title: "〈종이그림자방향실험〉",
+    titleEn: "",
+    medium: "패널에 수채 물감",
+    mediumEn: "Watercolor on panel",
+    size: "27.3 × 34.8 cm",
+    images: [
+      { src: "works/papershadow.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                  {
+    slug: "sadness",
+    category: "Painting",
+    year: 2023,
+    title: "〈슬픔의 삼각형〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감",
+    mediumEn: "Watercolor on canvas",
+    size: "45.5 × 53 cm",
+    images: [
+      { src: "works/sadness.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                    {
+    slug: "meeting",
+    category: "Painting",
+    year: 2023,
+    title: "〈우천시 행사 취소〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감, 연필",
+    mediumEn: "Watercolor, Pencil on canvas",
+    size: "41 × 52.5 cm",
+    images: [
+      { src: "works/meeting.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                      {
+    slug: "persimon",
+    category: "Painting",
+    year: 2023,
+    title: "〈감 떨어지는 조명〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감",
+    mediumEn: "Watercolor on canvas",
+    size: "130.3 × 80.3 cm",
+    images: [
+      { src: "works/persimon.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                        {
+    slug: "soju",
+    category: "Painting",
+    year: 2023,
+    title: "〈천사들의 소주잔〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감",
+    mediumEn: "Watercolor on canvas",
+    size: "64.5 × 50 cm",
+    images: [
+      { src: "works/soju.jpg", caption: "" }
+    ],
+    text: ""
+  },
+                          {
+    slug: "goodgirl",
+    category: "Painting",
+    year: 2023,
+    title: "〈착한 일 기차〉",
+    titleEn: "",
+    medium: "패널에 수채 물감, 오일파스텔, 유리타일",
+    mediumEn: "Watercolor, Oilpastel, Glass on canvas",
+    size: "36.5 × 51 cm",
+    images: [
+      { src: "works/goodgirl.jpg", caption: "" }
+    ],
+    text: ""
+  },
 ];
