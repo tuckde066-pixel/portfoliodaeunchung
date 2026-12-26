@@ -156,4 +156,74 @@ const WORKS = [
     ],
     text: ""
   },
+  {
+    slug: "kachi",
+    category: "Painting",
+    year: 2023,
+    title: "〈자세히 들여다 본 까치〉",
+    titleEn: "",
+    medium: "황마에 수채 물감",
+    mediumEn: "Watercolor on jute",
+    size: "45.5 × 53 cm",
+    images: [
+      { src: "works/kachi.jpg", caption: "" }
+    ],
+    text: ""
+  },
+    {
+    slug: "justdoit",
+    category: "Painting",
+    year: 2023,
+    title: "〈그냥 해〉",
+    titleEn: "",
+    medium: "캔버스에 수채 물감",
+    mediumEn: "Watercolor on jute",
+    size: "40.9 × 53 cm",
+    images: [
+      { src: "works/justdoit.jpg", caption: "" }
+    ],
+    text: ""
+  },
+      {
+    slug: "namu",
+    category: "Painting",
+    year: 2023,
+    title: "〈벌레 먹은 나무에 엉덩이 세 번 붙이기〉",
+    titleEn: "",
+    medium: "캔버스에 유화 물감, 오일파스텔",
+    mediumEn: "Oil, Oilpastel on jute",
+    size: "100 × 72.7 cm",
+    images: [
+      { src: "works/namu.jpg", caption: "" }
+    ],
+    text: ""
+  },
+        {
+    slug: "finger",
+    category: "Painting",
+    year: 2023,
+    title: "〈눅눅한 손가락들〉",
+    titleEn: "",
+    medium: "종이에 수채 물감",
+    mediumEn: "Watercolor on paper(Jangji)",
+    size: "90.9 × 72.7 cm",
+    images: [
+      { src: "works/finger.jpg", caption: "" }
+    ],
+    text: ""
+  },
+          {
+    slug: "thunder",
+    category: "Painting",
+    year: 2023,
+    title: "〈맴도는 충돌〉",
+    titleEn: "",
+    medium: "종이에 유화 물감, 오일파스텔",
+    mediumEn: "Oil, Oilpastel on paper(Jangji)",
+    size: "90.9 × 65.1 cm",
+    images: [
+      { src: "works/thunder.jpg", caption: "" }
+    ],
+    text: ""
+  },
 ];
