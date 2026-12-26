@@ -106,7 +106,7 @@ function renderWorksIndex(root) {
   const years = yearParam ? [yearParam] : yearsOf(WORKS_);
   SLIDES = [];
   root.innerHTML = years.map((y) => `
-    <section class="year-block">
+    <section class="year-block" data-year="${y}">
       <h2 class="year-label">${y}</h2>
       ${WORKS_.filter((w) => w.year === y).map((w) => {
         const first = SLIDES.length;
