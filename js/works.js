@@ -93,8 +93,8 @@ const WORKS = [
     mediumEn: "Acrylic on jute",
     size: "91.5 × 122.5 cm(double-sided)",
     images: [
-      { src: "works/sibling-01.jpg", caption: "", width: 62 },
-      { src: "works/sibling-02.jpg", caption: "", width: 38 }
+      { src: "works/sibling-01.jpg", caption: "", width: 60 },
+      { src: "works/sibling-02.jpg", caption: "", width: 40 }
     ],
     text: ""
   },
