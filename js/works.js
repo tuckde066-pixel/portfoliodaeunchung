@@ -96,7 +96,6 @@ const WORKS = [
       { src: "works/sibling-01.jpg", caption: "", width: 62 },
       { src: "works/sibling-02.jpg", caption: "", width: 38 }
     ],
-    ],
     text: ""
   },
       {
